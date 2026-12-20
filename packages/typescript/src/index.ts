@@ -9,7 +9,7 @@ export class Scale0 {
 
   constructor(options: Scale0ClientOptions) {
     this.apiKey = options.apiKey;
-    this.baseUrl = options.baseUrl ?? "https://api.scale0.sh";
+    this.baseUrl = options.baseUrl ?? "https://api.scale0.dev";
   }
 
   async health(): Promise<{ status: string; version: string }> {
