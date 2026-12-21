@@ -2,6 +2,9 @@
 
 Official TypeScript and Python SDKs for `scale0`—programmatic deployments, ephemeral AI agent sandboxes, log streaming, and environment management.
 
+> **Early preview.** The packages are stubs and are not published yet; the example below shows the
+> planned API. Docs: [docs.scale0.dev](https://docs.scale0.dev) · [scale0.dev](https://scale0.dev)
+
 ## Packages
 
 * `packages/typescript` (`@scale0/sdk`) — TypeScript / Node / Bun SDK
